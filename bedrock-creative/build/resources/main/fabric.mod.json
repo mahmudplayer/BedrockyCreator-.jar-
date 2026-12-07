@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "bedrockcreative",
+	"version": "1.0.0",
+	"name": "Bedrock Creative Inventory",
+	"description": "Replaces the Java creative inventory with a Bedrock-style one (grouped variants, 4 categories + search, recipe book, survival tab).",
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": { "client": [ "dev.bedrockui.BedrockCreativeClient" ] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
